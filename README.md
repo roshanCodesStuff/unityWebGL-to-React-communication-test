@@ -84,10 +84,8 @@ The communication between Unity and React works through:
 
 If you have any questions or want to contribute, feel free to open an issue or a pull request!
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
+:) 
 
 ---
 
-**Made with ❤️ by Roshan Bishwakarma**
+**Made with ❤️ by alter weak**
