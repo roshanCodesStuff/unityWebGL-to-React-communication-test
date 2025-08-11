@@ -1,70 +1,93 @@
-# Getting Started with Create React App
+# Unity WebGL to React Communication Test
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This repository contains a simple clicker game built entirely with Unity and exported using the WebGL build option. The game is embedded into a React app using the `react-unity-webgl` package, allowing seamless communication between Unity and React.
 
-## Available Scripts
+## Overview
 
-In the project directory, you can run:
+- The clicker game logic and visuals are created in Unity
+- Unity WebGL build files are loaded and rendered inside a React component via `react-unity-webgl`
+- Real-time communication is implemented where Unity sends score updates to React using custom browser events
+- React listens to these score updates to display the current score and update UI elements accordingly
+- The UI dynamically changes colors, fonts, background gradients, and shows achievement images based on score milestones
+- This project includes a demonstration of how Unity and React can interact efficiently via WebGL builds
 
-### `npm start`
+## Purpose
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project serves as a **test / prototype** for a larger upcoming project named **Space Trooper**, where more complex Unity-to-React communication and game integration will be needed.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features
 
-### `npm test`
+- ✨ Unity WebGL game embedded inside React
+- 🔄 React listens to custom events (`ScoreUpdate`) dispatched by Unity to update the UI
+- 🎨 Dynamic UI effects including color changes, animations, and achievement unlocking based on score
+- 📱 Responsive layout with achievements displayed alongside the game
+- 🌈 Background gradients and fonts change according to player progress
+- 🧩 Clean and modular React component using hooks
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## How to Run
 
-### `npm run build`
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/yourusername/unityWebGL-to-React-communication-test.git
+   cd unityWebGL-to-React-communication-test
+   ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. Ensure the Unity WebGL build files (`.loader.js`, `.data`, `.framework.js`, `.wasm`) are located in the `public/Build` folder
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. Start the React app:
+   ```bash
+   npm install
+   npm start
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+4. The app will open in your browser. Play the Unity clicker game on the left, and watch the React UI update with your score and achievements!
 
-### `npm run eject`
+## Dependencies
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- React
+- react-unity-webgl
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Folder Structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```
+/public
+  /Build
+    - newClickerBuild.loader.js
+    - newClickerBuild.data
+    - newClickerBuild.framework.js
+    - newClickerBuild.wasm
+/src
+  - App.js
+  - App.css
+  - ...
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Technical Implementation
 
-## Learn More
+The communication between Unity and React works through:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. **Unity Side**: Custom C# scripts dispatch browser events with score data
+2. **React Side**: Event listeners capture Unity events and update component state
+3. **Real-time Updates**: Score changes trigger immediate UI updates without page refresh
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Screenshots
 
-### Code Splitting
+*Add screenshots of your game and UI here*
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Notes
 
-### Analyzing the Bundle Size
+- This is a minimal proof-of-concept demo to validate communication between Unity WebGL builds and React
+- The game itself is a simple clicker made in Unity
+- The next goal is to apply this integration technique to the larger **Space Trooper** project
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Contributing
 
-### Making a Progressive Web App
+If you have any questions or want to contribute, feel free to open an issue or a pull request!
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## License
 
-### Advanced Configuration
+This project is open source and available under the [MIT License](LICENSE).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Made with ❤️ by Roshan Bishwakarma**
