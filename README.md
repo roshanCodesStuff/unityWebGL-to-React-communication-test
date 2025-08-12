@@ -2,6 +2,10 @@
 
 This repository contains a simple clicker game built entirely with Unity and exported using the WebGL build option. The game is embedded into a React app using the `react-unity-webgl` package, allowing seamless communication between Unity and React.
 
+## Caution 
+
+Works best when full-screen mode is toggled (F11).
+
 ## Overview
 
 - The clicker game logic and visuals are created in Unity
