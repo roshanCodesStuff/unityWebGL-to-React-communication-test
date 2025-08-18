@@ -1,4 +1,4 @@
-# Unity WebGL to React Communication Test
+<img width="1365" height="697" alt="image" src="https://github.com/user-attachments/assets/9b826319-2fa3-4a45-9dcb-95e357b46f35" /># Unity WebGL to React Communication Test
 
 This repository contains a simple clicker game built entirely with Unity and exported using the WebGL build option. The game is embedded into a React app using the `react-unity-webgl` package, allowing seamless communication between Unity and React.
 
@@ -74,9 +74,6 @@ The communication between Unity and React works through:
 2. **React Side**: Event listeners capture Unity events and update component state
 3. **Real-time Updates**: Score changes trigger immediate UI updates without page refresh
 
-## Screenshots
-
-*Add screenshots of your game and UI here*
 
 ## Notes
 
